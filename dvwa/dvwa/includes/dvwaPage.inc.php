@@ -195,8 +195,26 @@ function dvwaThemeGet() {
 // Рівень безпеки — рішення авторизації на сервері, тому значення захищається
 // HMAC-підписом на секреті, якого клієнт не знає.
 function dvwaSecurityCookieSecret() {
+	static $secret = null;
+	if( $secret !== null ) {
+		return $secret;
+	}
 	$s = getenv('DVWA_COOKIE_SECRET');
-	return ($s !== false && strlen($s) >= 16) ? $s : 'dvwa-rgr-fallback-secret-change-me';
+	if( $s !== false && strlen($s) >= 32 ) {
+		return $secret = $s;
+	}
+	// Секрет не задано: жодного вшитого значення в коді немає. Генеруємо випадковий
+	// секрет один раз і зберігаємо його поза веб-коренем з правами лише для власника.
+	$file = rtrim(sys_get_temp_dir(), '/\\') . DIRECTORY_SEPARATOR . 'dvwa_cookie_secret';
+	$stored = is_readable($file) ? trim((string) file_get_contents($file)) : '';
+	if( strlen($stored) >= 64 ) {
+		return $secret = $stored;
+	}
+	$generated = bin2hex(random_bytes(32));
+	$old = umask(0077);
+	file_put_contents($file, $generated, LOCK_EX);
+	umask($old);
+	return $secret = $generated;
 }
 
 function dvwaSecuritySign( $pLevel ) {

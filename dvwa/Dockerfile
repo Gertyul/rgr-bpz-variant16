@@ -7,8 +7,10 @@ LABEL org.opencontainers.image.licenses="gpl-3.0"
 WORKDIR /var/www/html
 
 # https://www.php.net/manual/en/image.installation.php
+# РГР-ВИПРАВЛЕННЯ (SCA): apt-get upgrade підтягує виправлені версії системних пакетів базового образу.
 RUN apt-get update \
  && export DEBIAN_FRONTEND=noninteractive \
+ && apt-get upgrade -y \
  && apt-get install -y zlib1g-dev libpng-dev libjpeg-dev libfreetype6-dev iputils-ping git zip unzip 7zip  \
  && apt-get clean -y && rm -rf /var/lib/apt/lists/* \
  && docker-php-ext-configure gd --with-jpeg --with-freetype \

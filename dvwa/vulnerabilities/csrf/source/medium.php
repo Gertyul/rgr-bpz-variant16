@@ -1,8 +1,15 @@
 <?php
 
 if( isset( $_GET[ 'Change' ] ) ) {
+	// РГР-ВИПРАВЛЕННЯ V1: перевірка Referer обходиться (досить згадати ім'я сервера
+	// будь-де в адресі сторінки зловмисника), тому, як і на рівні low, вимагаємо
+	// анти-CSRF токен сесії. Referer лишається як додатковий, а не єдиний захист.
+	$session_token = array_key_exists( 'session_token', $_SESSION ) ? $_SESSION[ 'session_token' ] : '';
+	checkToken( isset( $_REQUEST[ 'user_token' ] ) ? $_REQUEST[ 'user_token' ] : '', $session_token, 'index.php' );
+
 	// Checks to see where the request came from
-	if( stripos( $_SERVER[ 'HTTP_REFERER' ] ,$_SERVER[ 'SERVER_NAME' ]) !== false ) {
+	$referer = isset( $_SERVER[ 'HTTP_REFERER' ] ) ? $_SERVER[ 'HTTP_REFERER' ] : '';
+	if( stripos( $referer ,$_SERVER[ 'SERVER_NAME' ]) !== false ) {
 		// Get input
 		$pass_new  = $_GET[ 'password_new' ];
 		$pass_conf = $_GET[ 'password_conf' ];

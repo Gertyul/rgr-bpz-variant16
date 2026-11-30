@@ -1,12 +1,12 @@
 # V4. Відсутні прапорці HttpOnly / SameSite у PHPSESSID
 
-> POST http://127.0.0.1:4280/login.php
-> Cookie: security=low; PHPSESSID=9f07580ca55153e16db2a4d307bcec13
+> POST http://127.0.0.1:4281/login.php
+> Cookie: security=low; PHPSESSID=a77d28c4d4c897dda5cd50cff4719e42
 > Content-Type: application/x-www-form-urlencoded
-> [body] username=admin&password=password&Login=Login&user_token=05a0b74ff7ed531c086f8dd04cae8813
+> [body] username=admin&password=password&Login=Login&user_token=0000f9607dcbae3bc25aa3d9ed4d488d
 < HTTP 302
-< Date: Tue, 24 Nov 2026 03:30:45 GMT
-< Set-Cookie: PHPSESSID=9f07580ca55153e16db2a4d307bcec13; expires=Wed, 25 Nov 2026 03:30:45 GMT; Max-Age=86400; path=/; domain=127.0.0.1
+< Date: Mon, 30 Nov 2026 14:50:36 GMT
+< Set-Cookie: PHPSESSID=a77d28c4d4c897dda5cd50cff4719e42; expires=Tue, 01 Dec 2026 14:50:36 GMT; Max-Age=86400; path=/; domain=127.0.0.1
 < Location: index.php
 
 Прапорці HttpOnly та SameSite присутні: НІ

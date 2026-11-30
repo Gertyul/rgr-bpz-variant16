@@ -7,6 +7,8 @@ import requests
 
 BASE = os.environ.get("DVWA_URL", "http://127.0.0.1:4280")
 assert re.match(r"^http://(127\.0\.0\.1|localhost)(:\d+)?$", BASE), "Дозволено лише локальний стенд"
+# Сервіс БД у docker-compose, що відповідає цілі: db (виправлена) або db-baseline (вихідна).
+DB_SERVICE = os.environ.get("DVWA_DB_SERVICE", "db-baseline" if BASE.endswith(":4281") else "db")
 
 ADMIN_USER = "admin"
 ADMIN_PASS = "password"  # синтетичний обліковий запис DVWA за замовчуванням
@@ -80,7 +82,7 @@ def reset_admin_password():
             if "=" in line and not line.startswith("#"):
                 k, v = line.strip().split("=", 1)
                 env[k] = v
-    subprocess.run(["docker", "compose", "exec", "-T", "db", "mariadb", "-udvwa",
+    subprocess.run(["docker", "compose", "exec", "-T", DB_SERVICE, "mariadb", "-udvwa",
                     "-p" + env["DVWA_DB_PASSWORD"], "dvwa", "-e",
                     "UPDATE users SET password=MD5('password') WHERE user='admin';"],
                    check=True, capture_output=True,

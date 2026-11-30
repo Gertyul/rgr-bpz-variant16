@@ -1,15 +1,19 @@
 {
-  "total": 49,
-  "TP": 44,
-  "FP": 5,
+  "total": 64,
+  "TP": 49,
+  "FP": 15,
   "by_tool": {
     "SAST/Semgrep": {
-      "TP": 40,
-      "FP": 4
+      "TP": 30,
+      "FP": 14
     },
     "Secrets/gitleaks": {
       "TP": 0,
       "FP": 1
+    },
+    "SCA/Trivy (образ)": {
+      "TP": 15,
+      "FP": 0
     },
     "Config/Trivy": {
       "TP": 4,

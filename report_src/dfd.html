@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8">
+<style>
+  :root{color-scheme:light}
+  body{margin:0;background:#fff;font-family:"Times New Roman",serif}
+  .lbl{font:14px/1.2 "Times New Roman",serif;fill:#111}
+  .sub{font:11px "Times New Roman",serif;fill:#555}
+  .ent{fill:#eef2f7;stroke:#33506e;stroke-width:1.5}
+  .proc{fill:#e8f3ea;stroke:#2e6b3a;stroke-width:1.5}
+  .store{fill:#fff7e6;stroke:#9a6a00;stroke-width:1.5}
+  .flow{stroke:#444;stroke-width:1.4;fill:none;marker-end:url(#a)}
+  .flbl{font:11px "Times New Roman",serif;fill:#333}
+  .tb{stroke:#b00;stroke-width:1.4;stroke-dasharray:7 5;fill:none}
+  .tbl{font:italic 11px "Times New Roman",serif;fill:#b00}
+</style></head>
+<body>
+<svg id="d" width="900" height="560" viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#444"/></marker></defs>
+  <rect class="tb" x="20" y="90" width="210" height="300" rx="8"/>
+  <text class="tbl" x="25" y="85">Межа довіри: браузер користувача</text>
+  <rect class="tb" x="300" y="60" width="330" height="430" rx="8"/>
+  <text class="tbl" x="305" y="55">Межа довіри: сервер застосунку (Docker)</text>
+  <rect class="tb" x="690" y="150" width="190" height="200" rx="8"/>
+  <text class="tbl" x="695" y="145">Межа довіри: мережа БД (internal)</text>
+  <rect class="ent" x="45" y="120" width="160" height="60" rx="4"/>
+  <text class="lbl" x="60" y="145">Адміністратор (E1)</text>
+  <text class="sub" x="60" y="163">браузер, сесійна cookie</text>
+  <rect class="ent" x="45" y="300" width="160" height="60" rx="4"/>
+  <text class="lbl" x="60" y="325">Сайт зловмисника (E2)</text>
+  <text class="sub" x="60" y="343">інше походження :8081</text>
+  <ellipse class="proc" cx="465" cy="180" rx="120" ry="42"/>
+  <text class="lbl" x="400" y="178">DVWA веб-застосунок (P1)</text>
+  <text class="sub" x="405" y="196">Apache + PHP 8, сесії</text>
+  <ellipse class="proc" cx="465" cy="330" rx="120" ry="42"/>
+  <text class="lbl" x="398" y="328">Підсистема автентифікації (P2)</text>
+  <text class="sub" x="405" y="346">вхід, рівень безпеки, токени</text>
+  <path class="store" d="M720 180 h150 v70 h-150 z"/>
+  <line class="store" x1="720" y1="195" x2="870" y2="195"/>
+  <text class="lbl" x="735" y="215">D1 MariaDB</text>
+  <text class="sub" x="735" y="233">users, хеші паролів</text>
+  <path class="store" d="M720 270 h150 v60 h-150 z"/>
+  <line class="store" x1="720" y1="285" x2="870" y2="285"/>
+  <text class="lbl" x="735" y="305">D2 Сховище сесій (PHP)</text>
+  <path class="flow" d="M205 150 H345"/>
+  <text class="flbl" x="215" y="142">1. HTTP-запити, cookie</text>
+  <path class="flow" d="M345 185 H205"/>
+  <text class="flbl" x="215" y="205">2. HTML, Set-Cookie</text>
+  <path class="flow" d="M205 325 C 260 300, 300 240, 360 205"/>
+  <text class="flbl" x="210" y="285">3. міжсайтовий запит (CSRF)</text>
+  <path class="flow" d="M465 222 V288"/>
+  <text class="flbl" x="470" y="262">4. перевірка входу/токена</text>
+  <path class="flow" d="M585 180 H715"/>
+  <text class="flbl" x="595" y="172">5. SQL-запити</text>
+  <path class="flow" d="M585 320 C 650 300, 690 300, 715 300"/>
+  <text class="flbl" x="600" y="330">6. читання/запис сесії</text>
+</svg>
+</body></html>

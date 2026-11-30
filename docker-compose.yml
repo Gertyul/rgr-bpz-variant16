@@ -13,7 +13,7 @@ services:
       DB_USER: dvwa
       DB_PASSWORD: ${DVWA_DB_PASSWORD:?set in .env}
       DEFAULT_SECURITY_LEVEL: ${DEFAULT_SECURITY_LEVEL:-low}
-      DVWA_COOKIE_SECRET: ${DVWA_COOKIE_SECRET:-}
+      DVWA_COOKIE_SECRET: ${DVWA_COOKIE_SECRET:?set in .env (openssl rand -hex 32)}
     depends_on: [db]
     networks: [frontend, backend]
     ports:
@@ -42,6 +42,37 @@ services:
       - "127.0.0.1:8081:80"
     profiles: [poc]
 
+  # Вихідна (невиправлена) DVWA для демонстрації стану «до» поруч із виправленою.
+  # Код взято з офіційного репозиторію на тому самому коміті, що й тека dvwa/.
+  dvwa-baseline:
+    # Образ збирається командою:
+    #   docker build -t rgr16/dvwa:baseline https://github.com/digininja/DVWA.git#502ac150ce37c20ca6e04cab7c5ca959f315f2d0
+    image: rgr16/dvwa:baseline
+    pull_policy: never
+    environment:
+      DB_SERVER: db-baseline
+      DB_DATABASE: dvwa
+      DB_USER: dvwa
+      DB_PASSWORD: ${DVWA_DB_PASSWORD:?set in .env}
+      DEFAULT_SECURITY_LEVEL: low
+    depends_on: [db-baseline]
+    networks: [frontend, backend]
+    ports:
+      - "127.0.0.1:4281:80"
+    profiles: [baseline]
+
+  db-baseline:
+    image: docker.io/library/mariadb:10.11
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DVWA_DB_ROOT_PASSWORD:?set in .env}
+      MARIADB_DATABASE: dvwa
+      MARIADB_USER: dvwa
+      MARIADB_PASSWORD: ${DVWA_DB_PASSWORD:?set in .env}
+    volumes:
+      - dbdata-baseline:/var/lib/mysql
+    networks: [backend]
+    profiles: [baseline]
+
 networks:
   frontend: {}
   backend:
@@ -49,3 +80,4 @@ networks:
 
 volumes:
   dbdata: {}
+  dbdata-baseline: {}

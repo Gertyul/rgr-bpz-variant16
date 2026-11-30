@@ -2,7 +2,7 @@
 
 > GET http://127.0.0.1:4280/login.php
 < HTTP 200
-< Date: Tue, 24 Nov 2026 04:44:03 GMT
-< Set-Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; path=/; HttpOnly, PHPSESSID=3d2e212daaf0a4eb38d2904c18922fc4; expires=Wed, 25 Nov 2026 04:44:03 GMT; Max-Age=86400; path=/; domain=127.0.0.1; HttpOnly; SameSite=Lax, PHPSESSID=158e7158c6ea94e243df0490020dfd6f; expires=Wed, 25 Nov 2026 04:44:03 GMT; Max-Age=86400; path=/; domain=127.0.0.1; HttpOnly; SameSite=Lax
-Отриманий токен: ec47536c355738afc8bb91806d8891ba1f9eda1d41a488aee274a5b200d59ec4
-Відтворення uniqid() у межах секунди із заголовка Date (1795495443): збігу не знайдено
+< Date: Mon, 30 Nov 2026 14:50:47 GMT
+< Set-Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; path=/; HttpOnly, PHPSESSID=870383111b9a8d0fe91d3a3755775d80; expires=Tue, 01 Dec 2026 14:50:47 GMT; Max-Age=86400; path=/; domain=127.0.0.1; HttpOnly; SameSite=Lax, PHPSESSID=a7931fafd8fc6df33f7ffdaddb453772; expires=Tue, 01 Dec 2026 14:50:47 GMT; Max-Age=86400; path=/; domain=127.0.0.1; HttpOnly; SameSite=Lax
+Отриманий токен: 06060d728f0a63ade01dd8d4a300560e26b6f3ed31943e117b613c59c7de6fa7
+Відтворення uniqid() у межах секунди із заголовка Date (1796050247): збігу не знайдено

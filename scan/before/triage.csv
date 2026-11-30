@@ -1,51 +1,68 @@
-﻿Інструмент,Правило/ID,Критичність,Файл,Рядок,Вердикт,Коментар
-SAST/Semgrep,tainted-filename,WARNING,instructions.php,26,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,phpinfo-use,ERROR,phpinfo.php,8,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/api/src/HealthController.php,88,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/low.php,22,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/low.php,35,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/low.php,79,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/medium.php,21,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/medium.php,28,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/medium.php,71,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/brute/source/low.php,12,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,echoed-request,ERROR,vulnerabilities/csp/source/jsonp.php,12,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/high.php,26,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/high.php,26,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/high.php,30,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/high.php,30,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/impossible.php,22,FP,Вхід валідовано is_numeric по кожному октету; ін'єкція неможлива
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/impossible.php,22,FP,Вхід валідовано is_numeric по кожному октету; ін'єкція неможлива
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/impossible.php,26,FP,Вхід валідовано is_numeric по кожному октету; ін'єкція неможлива
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/impossible.php,26,FP,Вхід валідовано is_numeric по кожному октету; ін'єкція неможлива
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/low.php,10,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/low.php,10,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/low.php,14,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/low.php,14,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/medium.php,19,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/medium.php,19,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/medium.php,23,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/medium.php,23,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/fi/source/high.php,7,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli/source/low.php,10,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli/source/low.php,31,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/high.php,11,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/high.php,33,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/low.php,11,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/low.php,32,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/medium.php,34,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_help.php,20,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_help.php,22,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source.php,63,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source.php,67,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source.php,68,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,14,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,18,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,22,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,26,TP,Небезпечний потік підтверджено ручним оглядом
-SAST/Semgrep (власне),predictable-token-from-uniqid,ERROR,dvwa/includes/dvwaPage.inc.php,650,TP,Профіль варіанта 16: передбачуваний токен/прапорці cookie
-SAST/Semgrep (власне),insecure-cookie-flags,WARNING,vulnerabilities/weak_id/source/high.php,11,TP,Профіль варіанта 16: передбачуваний токен/прапорці cookie
-Secrets/gitleaks,generic-api-key,LOW,vulnerabilities/csrf/help/help.php,54,FP,Приклад токена в тексті довідки
+﻿Інструмент,Правило/ID,Критичність,Об'єкт,Рядок/фікс,Вердикт,Обґрунтування
+SAST/Semgrep,predictable-token-from-uniqid,ERROR,dvwa/includes/dvwaPage.inc.php,650,TP,Профіль варіанта: токен md5(uniqid()) відтворено перебором (див. V6)
+SAST/Semgrep,tainted-filename,WARNING,instructions.php,26,FP,"doc обирається з білого списку (array_key_exists), інакше readme; обхід ../ перевірено вручну - не читається"
+SAST/Semgrep,phpinfo-use,ERROR,phpinfo.php,8,TP,phpinfo() розкриває конфігурацію середовища
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/api/src/HealthController.php,88,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/low.php,22,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/low.php,35,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/low.php,79,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/medium.php,21,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/medium.php,28,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/bac/source/medium.php,71,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/brute/source/low.php,12,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,echoed-request,ERROR,vulnerabilities/csp/source/jsonp.php,12,TP,Відбитий XSS: вхід з запиту потрапляє у відповідь без екранування
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/high.php,26,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/high.php,26,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/high.php,30,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/high.php,30,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/impossible.php,22,FP,Кожен октет перевіряється is_numeric і IP збирається заново; ін'єкція неможлива
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/impossible.php,22,FP,Кожен октет перевіряється is_numeric і IP збирається заново; ін'єкція неможлива
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/impossible.php,26,FP,Кожен октет перевіряється is_numeric і IP збирається заново; ін'єкція неможлива
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/impossible.php,26,FP,Кожен октет перевіряється is_numeric і IP збирається заново; ін'єкція неможлива
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/low.php,10,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/low.php,10,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/low.php,14,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/low.php,14,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/medium.php,19,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/medium.php,19,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,WARNING,vulnerabilities/exec/source/medium.php,23,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-exec,ERROR,vulnerabilities/exec/source/medium.php,23,TP,Ін'єкцію команд ОС підтверджено (shell_exec з неперевіреним вводом)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/fi/source/high.php,7,TP,Слабкий allowlist fnmatch('file*'); документований обхід через обгортки (рівень high)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli/source/low.php,10,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli/source/low.php,31,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/high.php,11,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/high.php,33,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/low.php,11,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/low.php,32,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-sql-string,ERROR,vulnerabilities/sqli_blind/source/medium.php,34,TP,SQL-ін'єкцію підтверджено ручною перевіркою (вивід рядків за 1' OR '1'='1)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_help.php,20,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_help.php,22,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source.php,63,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source.php,67,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source.php,68,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,14,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,18,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,22,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,tainted-filename,WARNING,vulnerabilities/view_source_all.php,26,FP,Шлях будується як vulnerabilities/<id>/source/<level>.php; спроба ../etc/passwd не читає файл (перевірено вручну)
+SAST/Semgrep,insecure-cookie-flags,WARNING,vulnerabilities/weak_id/source/high.php,11,TP,Профіль варіанта: cookie без HttpOnly/SameSite
+SAST/Semgrep (власне),predictable-token-from-uniqid,ERROR,dvwa/includes/dvwaPage.inc.php,650,TP,Профіль варіанта: токен md5(uniqid()) відтворено перебором (див. V6)
+SAST/Semgrep (власне),insecure-cookie-flags,WARNING,vulnerabilities/weak_id/source/high.php,11,TP,Профіль варіанта: cookie без HttpOnly/SameSite
+Secrets/gitleaks,generic-api-key,LOW,vulnerabilities/csrf/help/help.php,54,FP,"Приклад токена в тексті довідки, а не дійсний секрет"
+SCA/Trivy (образ),CVE-2026-6653,CRITICAL,libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-60002,CRITICAL,openssh-client 1:10.0p1-7+deb13u4,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-14266,HIGH,7zip 25.01+dfsg-1~deb13u2,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-48095,HIGH,7zip 25.01+dfsg-1~deb13u2,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-76642,HIGH,bsdutils 1:2.41.5-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-78408,HIGH,bsdutils 1:2.41.5-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-78409,HIGH,bsdutils 1:2.41.5-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-78410,HIGH,bsdutils 1:2.41.5-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-12064,HIGH,curl 8.14.1-2+deb13u7,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-8458,HIGH,curl 8.14.1-2+deb13u7,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-105437,HIGH,git 1:2.47.3-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-111760,HIGH,git 1:2.47.3-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-114466,HIGH,git 1:2.47.3-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-105437,HIGH,git-man 1:2.47.3-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
+SCA/Trivy (образ),CVE-2026-111760,HIGH,git-man 1:2.47.3-0+deb13u1,-,TP,Вразлива залежність базового образу; фікс: немає
 Config/Trivy,DS-0002,HIGH,Dockerfile,,TP,Image user should not be 'root'
 Config/Trivy,DS-0013,MEDIUM,Dockerfile,24,TP,'RUN cd ...' to change directory
 Config/Trivy,DS-0026,LOW,Dockerfile,,TP,No HEALTHCHECK defined

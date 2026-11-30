@@ -1,30 +1,30 @@
 # V3. Weak Session IDs
 
 > POST http://127.0.0.1:4280/vulnerabilities/weak_id/
-> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; PHPSESSID=3cd7c484759db467c2dc25c2e85631d2
+> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; PHPSESSID=f4612475e497c1622212ee95e7e7b539
 < HTTP 200
-< Date: Tue, 24 Nov 2026 04:44:03 GMT
-< Set-Cookie: dvwaSession=40c716320e05ee6b5a11358767ae06c3; path=/; HttpOnly
+< Date: Mon, 30 Nov 2026 14:50:47 GMT
+< Set-Cookie: dvwaSession=c6ee68afef57ae737f505752496d67cd; path=/; HttpOnly
 > POST http://127.0.0.1:4280/vulnerabilities/weak_id/
-> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=40c716320e05ee6b5a11358767ae06c3; PHPSESSID=3cd7c484759db467c2dc25c2e85631d2
+> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=c6ee68afef57ae737f505752496d67cd; PHPSESSID=f4612475e497c1622212ee95e7e7b539
 < HTTP 200
-< Date: Tue, 24 Nov 2026 04:44:03 GMT
-< Set-Cookie: dvwaSession=fda56d5eba8dfe7fef847344cc547c41; path=/; HttpOnly
+< Date: Mon, 30 Nov 2026 14:50:47 GMT
+< Set-Cookie: dvwaSession=80463eb05f6f285c4f04ad31baae073d; path=/; HttpOnly
 > POST http://127.0.0.1:4280/vulnerabilities/weak_id/
-> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=fda56d5eba8dfe7fef847344cc547c41; PHPSESSID=3cd7c484759db467c2dc25c2e85631d2
+> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=80463eb05f6f285c4f04ad31baae073d; PHPSESSID=f4612475e497c1622212ee95e7e7b539
 < HTTP 200
-< Date: Tue, 24 Nov 2026 04:44:03 GMT
-< Set-Cookie: dvwaSession=36963d533322488a784153dfb44760e2; path=/; HttpOnly
+< Date: Mon, 30 Nov 2026 14:50:47 GMT
+< Set-Cookie: dvwaSession=6abf8503a45221d5988cad4eeaa83d14; path=/; HttpOnly
 > POST http://127.0.0.1:4280/vulnerabilities/weak_id/
-> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=36963d533322488a784153dfb44760e2; PHPSESSID=3cd7c484759db467c2dc25c2e85631d2
+> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=6abf8503a45221d5988cad4eeaa83d14; PHPSESSID=f4612475e497c1622212ee95e7e7b539
 < HTTP 200
-< Date: Tue, 24 Nov 2026 04:44:03 GMT
-< Set-Cookie: dvwaSession=609276dfb547b5be3648b24137939791; path=/; HttpOnly
+< Date: Mon, 30 Nov 2026 14:50:47 GMT
+< Set-Cookie: dvwaSession=11f59f0b304178f6ca479f61b30b1bf8; path=/; HttpOnly
 > POST http://127.0.0.1:4280/vulnerabilities/weak_id/
-> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=609276dfb547b5be3648b24137939791; PHPSESSID=3cd7c484759db467c2dc25c2e85631d2
+> Cookie: security=low%7C21af74b97169917a79a08fb33b7b0263f15655517e44182a1da2b2209bc9157b; dvwaSession=11f59f0b304178f6ca479f61b30b1bf8; PHPSESSID=f4612475e497c1622212ee95e7e7b539
 < HTTP 200
-< Date: Tue, 24 Nov 2026 04:44:03 GMT
-< Set-Cookie: dvwaSession=dfe41fb65493353787e840dbcd5c993a; path=/; HttpOnly
+< Date: Mon, 30 Nov 2026 14:50:47 GMT
+< Set-Cookie: dvwaSession=89f8c139173873b3dc250da0d39ef989; path=/; HttpOnly
 
-Послідовність dvwaSession: ['40c716320e05ee6b5a11358767ae06c3', 'fda56d5eba8dfe7fef847344cc547c41', '36963d533322488a784153dfb44760e2', '609276dfb547b5be3648b24137939791', 'dfe41fb65493353787e840dbcd5c993a']
+Послідовність dvwaSession: ['c6ee68afef57ae737f505752496d67cd', '80463eb05f6f285c4f04ad31baae073d', '6abf8503a45221d5988cad4eeaa83d14', '11f59f0b304178f6ca479f61b30b1bf8', '89f8c139173873b3dc250da0d39ef989']
 Значення не передбачаються

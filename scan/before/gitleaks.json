@@ -8,7 +8,7 @@
   "EndColumn": 46,
   "Match": "user-token: 026d0caed93471b507ed460ebddbd096\r",
   "Secret": "026d0caed93471b507ed460ebddbd096",
-  "File": "/src/dvwa/vulnerabilities/csrf/help/help.php",
+  "File": "/base/dvwa_base/vulnerabilities/csrf/help/help.php",
   "SymlinkFile": "",
   "Commit": "",
   "Entropy": 3.5192475,
@@ -17,6 +17,6 @@
   "Date": "",
   "Message": "",
   "Tags": [],
-  "Fingerprint": "/src/dvwa/vulnerabilities/csrf/help/help.php:generic-api-key:54"
+  "Fingerprint": "/base/dvwa_base/vulnerabilities/csrf/help/help.php:generic-api-key:54"
  }
 ]
