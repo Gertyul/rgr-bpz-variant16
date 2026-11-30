@@ -74,16 +74,21 @@ def can_login(password) -> bool:
 
 
 def reset_admin_password():
-    """Повертає пароль admin до 'password' прямим запитом у БД контейнера (лише стенд)."""
+    """Повертає пароль admin до 'password'. Основний шлях — прямий запит у БД
+    контейнера; якщо Docker недоступний або образ БД інакший (напр. у середовищі CI),
+    застосовується скидання через setup.php, що також відновлює admin/password."""
     import subprocess
-    env = {}
-    with open(os.path.join(os.path.dirname(__file__), "..", ".env"), encoding="utf-8") as f:
-        for line in f:
-            if "=" in line and not line.startswith("#"):
-                k, v = line.strip().split("=", 1)
-                env[k] = v
-    subprocess.run(["docker", "compose", "exec", "-T", DB_SERVICE, "mariadb", "-udvwa",
-                    "-p" + env["DVWA_DB_PASSWORD"], "dvwa", "-e",
-                    "UPDATE users SET password=MD5('password') WHERE user='admin';"],
-                   check=True, capture_output=True,
-                   cwd=os.path.join(os.path.dirname(__file__), ".."))
+    try:
+        env = {}
+        with open(os.path.join(os.path.dirname(__file__), "..", ".env"), encoding="utf-8") as f:
+            for line in f:
+                if "=" in line and not line.startswith("#"):
+                    k, v = line.strip().split("=", 1)
+                    env[k] = v
+        subprocess.run(["docker", "compose", "exec", "-T", DB_SERVICE, "mariadb", "-udvwa",
+                        "-p" + env["DVWA_DB_PASSWORD"], "dvwa", "-e",
+                        "UPDATE users SET password=MD5('password') WHERE user='admin';"],
+                       check=True, capture_output=True,
+                       cwd=os.path.join(os.path.dirname(__file__), ".."))
+    except (subprocess.CalledProcessError, FileNotFoundError, KeyError, OSError):
+        setup_db()  # відновлює таблицю users з типовим обліковим записом admin/password
